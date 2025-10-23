@@ -1,0 +1,45 @@
+.log-sign-section {
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(240, 248, 255, 0.819);
+  height: 80vh;
+  margin: auto;
+  gap: 50px;
+  border: 3px solid black;
+  padding: 20px;
+  max-width: 80%;
+  margin-top: 60px;
+  border-radius: 20px;
+}
+
+.login-form {
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+  width: 50%;
+  border-radius: 16px;
+}
+.log-sign-form {
+  width: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.signIn-form {
+  border: 2px solid black;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+  width: 50%;
+}
+.button {
+  padding: 10px;
+  width: 50%;
+  display: block;
+  margin: auto;
+  margin-top: 15px;
+}

@@ -7,15 +7,15 @@ function Home() {
       <Navigationbar />
       <section className="home-section">
         <div className="main-page">
-          <h2 className="discover">Discover the special flavor ...</h2>
+          <h2 className="discover">Welcome to Deliciously</h2>
           <img
             className="pasta-img"
-            alt="pasta"
-            src="https://png.pngtree.com/png-vector/20240901/ourmid/pngtree-pasta-with-pesto-and-basil-png-image_13711930.png"
+            alt="lunch"
+            src="https://png.pngtree.com/png-vector/20250321/ourmid/pngtree-delicious-fast-food-chicken-tenders-art-illustration-png-image_15833244.png"
           />
           <br />
 
-          <h3>Pasta al pesto</h3>
+          <h3>Find the inspiration you need...</h3>
           <p>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate
             nihil magni corporis ad neque, saepe ex at praesentium nemo officiis
